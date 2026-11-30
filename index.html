@@ -1,36 +1,8 @@
 <!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#172554">
-  <meta name="description" content="Matemáticas desde Primaria hasta Bachillerato: explicaciones paso a paso, gráficos manipulables, práctica autocorregible y rutas de aprendizaje MAER de Academia Teseracto.">
-  <meta property="og:title" content="Academia Teseracto | Portal de Matemáticas">
-  <meta property="og:description" content="Entender, practicar y avanzar. Un portal de Matemáticas para Primaria, ESO y Bachillerato.">
-  <title>Matemáticas | Academia Teseracto</title>
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./assets/styles.css">
-  <script src="./data/catalog.js" defer></script>
-  <script src="./data/practice.js" defer></script>
-  <script src="./assets/app.js" defer></script>
-</head>
-<body>
-  <button class="skip" type="button" id="skip-content">Saltar al contenido</button>
-  <header class="site-header">
-    <div class="shell header-layout">
-      <a class="brand" href="#/inicio" aria-label="Academia Teseracto, inicio del portal de Matemáticas"><img src="./assets/logo-teseracto.svg" alt="Academia Teseracto" width="200" height="49"><span class="brand-divider"></span><span class="brand-subtitle">MATEMÁTICAS</span></a>
-      <nav class="top-nav" aria-label="Navegación principal">
-        <a href="#/inicio" data-nav="inicio">Inicio</a><a href="#/catalogo" data-nav="catalogo">Temario</a><a href="#/maer" data-nav="maer">Ruta MAER</a><a href="#/progreso" data-nav="progreso">Mi progreso</a><a href="#/docentes" data-nav="docentes">Docentes</a>
-      </nav>
-      <a class="header-cta" href="#/catalogo">Explorar temas <span aria-hidden="true">↗</span></a>
-    </div>
-  </header>
-  <noscript><p style="padding:2rem;text-align:center">Este portal necesita JavaScript para mostrar las lecciones interactivas. Actívalo en tu navegador para acceder al temario.</p></noscript>
-  <main id="app" class="app-main shell" tabindex="-1" aria-live="polite"><section class="loading"><p>Cargando las lecciones de Matemáticas…</p></section></main>
-  <footer class="site-footer"><div class="shell footer-wrap"><div><strong>Academia Teseracto</strong><span>Aprender tiene sentido cuando entiendes el camino.</span></div><div><span>Primaria · ESO · Bachillerato</span><small>Portal educativo v1.1 · 25/11/2026 · Datos guardados solo en este dispositivo</small></div><a href="https://academiateseracto.es" target="_blank" rel="noopener noreferrer">academiateseracto.es</a></div></footer>
-  <nav class="mobile-nav" aria-label="Navegación móvil"><a href="#/inicio"><span aria-hidden="true">⌂</span>Inicio</a><a href="#/catalogo"><span aria-hidden="true">▦</span>Temas</a><a href="#/maer"><span aria-hidden="true">◎</span>MAER</a><a href="#/progreso"><span aria-hidden="true">▤</span>Avance</a><a href="#/docentes"><span aria-hidden="true">▣</span>Docentes</a></nav>
-  <input id="import-file" type="file" accept="application/json,.json" hidden aria-label="Seleccionar archivo JSON de progreso">
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-</body>
-</html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#182044"><title>MAER | Busca tu ejercicio · Academia Teseracto</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="app.js"></script></head>
+<body><a class="skip" href="#main">Saltar al ejercicio</a><header><nav class="wrap top"><a class="brand" href="../"><img src="logo.png" alt="Academia Teseracto"></a><a href="../">← Portal matemático</a><a href="#pdfs">Material PDF</a></nav></header>
+<main id="main" class="wrap"><section class="hero"><div><div class="eyebrow">MAER · ESO / 1.º–2.º Bachillerato</div><h1>Tu hoja de papel.<br><em>Tu explicación.</em></h1><p>Busca la clave impresa, observa cada paso y prueba otros números. No necesitas memorizar antes de entender.</p><div class="pills"><span>Mirar</span><span>Aclarar</span><span>Entrenar</span><span>Revisar</span></div></div><div class="search-panel"><label for="key">¿Qué código tiene tu ejercicio?</label><form id="search"><input id="key" name="codigo" type="search" autocapitalize="characters" placeholder="Ej. B01P-01 o M15" autocomplete="off"><button type="submit" class="primary">Buscar →</button></form><small>La clave del ejercicio abre exactamente sus números; la clave M abre un método con varias versiones.</small><p id="message" aria-live="polite"></p></div></section>
+<div class="layout"><aside class="panel library"><h2>Explorar métodos</h2><label for="method">Tema</label><select id="method"></select><label for="kind">Tipo de material</label><select id="kind"><option value="">Todos</option><option>Academia</option><option>Casa</option><option>Revisión</option><option>Diagnóstico</option><option>Práctica digital</option></select><label for="level">Nivel de la destreza</label><select id="level"><option value="">Todos</option><option>ESO</option><option>Bachillerato</option></select><label for="topicq">Buscar por palabra</label><input id="topicq" type="search" placeholder="Ej. dominio, vértice…"><div class="count" id="count"></div><div id="list"></div><div class="pagination"><button id="prevpage">←</button><span id="page"></span><button id="nextpage">→</button></div></aside>
+<section class="panel viewer" id="viewer" tabindex="-1" aria-live="polite"></section></div>
+<section class="panel PDFs" id="pdfs"><div class="eyebrow">Mismo código · papel y pantalla</div><h2>Descarga tus cuadernos</h2><div class="pdfgrid"><a href="materiales/01_Cuaderno_Academia.pdf" download><strong>01 · Academia + revisión y diagnóstico</strong><span>Imprimir · enunciados y espacio para trabajar</span></a><a href="materiales/02_Deberes_Casa.pdf" download><strong>02 · Casa</strong><span>Imprimir · práctica entre sesiones</span></a><a href="materiales/03_Guia_Profesor.pdf" download><strong>03 · Guía docente</strong><span>Preparación y soluciones con pasos</span></a><a href="materiales/04_Consulta_Digital.pdf" download><strong>04 · Consulta digital</strong><span>No imprimir · índice de métodos y soluciones</span></a><a href="materiales/05_PDF_Maestro.pdf" download><strong>05 · PDF maestro</strong><span>Todos los materiales reunidos</span></a></div><p class="note">En una web pública, todas las descargas son públicas. No hay nombres ni datos de estudiantes. La guía docente y las soluciones deben consultarse después del intento, no antes del minicontrol.</p></section>
+<footer>Academia Teseracto · El método antes que la respuesta · 2.º Bachillerato con puente de fundamentos.</footer></main></body></html>

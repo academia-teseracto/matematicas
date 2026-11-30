@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#172554">
+  <meta name="description" content="Matemáticas desde Primaria hasta Bachillerato: explicaciones paso a paso, gráficos manipulables, práctica autocorregible y rutas de aprendizaje MAER de Academia Teseracto.">
+  <meta property="og:title" content="Academia Teseracto | Portal de Matemáticas">
+  <meta property="og:description" content="Entender, practicar y avanzar. Un portal de Matemáticas para Primaria, ESO y Bachillerato.">
+  <title>Matemáticas | Academia Teseracto</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./data/catalog.js" defer></script>
+  <script src="./data/practice.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+<style>
+  .maer-quick{background:#e8f4ef;border-bottom:1px solid #c5dbd2}.maer-quick .shell{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}.maer-quick-copy{flex:1 1 270px}.maer-quick-copy strong{display:block;color:#154d4c;font-size:1rem}.maer-quick-copy small{color:#344e52;font-size:.81rem}.maer-quick form{display:flex;gap:8px;flex:1 1 330px;align-items:center}.maer-quick input{min-width:0;flex:1;padding:10px 12px;border:1px solid #91b6a9;border-radius:8px;font:inherit;background:#fff}.maer-quick button{border:0;border-radius:8px;padding:11px 15px;background:#215b57;color:white;font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}.maer-quick a{color:#154d4c;font-weight:700}.maer-quick :focus-visible{outline:3px solid #d59b43;outline-offset:3px}@media(max-width:480px){.maer-quick .shell{gap:7px}.maer-quick form{flex:1 1 100%}}
+</style></head>
+<body>
+  <button class="skip" type="button" id="skip-content">Saltar al contenido</button>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="#/inicio" aria-label="Academia Teseracto, inicio del portal de Matemáticas"><img src="./assets/logo-teseracto.svg" alt="Academia Teseracto" width="200" height="49"><span class="brand-divider"></span><span class="brand-subtitle">MATEMÁTICAS</span></a>
+      <nav class="top-nav" aria-label="Navegación principal">
+        <a href="#/inicio" data-nav="inicio">Inicio</a><a href="#/catalogo" data-nav="catalogo">Temario</a><a href="#/maer" data-nav="maer">Ruta MAER</a><a href="#/progreso" data-nav="progreso">Mi progreso</a><a href="#/docentes" data-nav="docentes">Docentes</a>
+      </nav>
+      <a class="header-cta" href="#/catalogo">Explorar temas <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <section class="maer-quick" aria-label="Buscador de claves MAER"><div class="shell"><div class="maer-quick-copy"><strong>¿Tienes un código en tu cuaderno?</strong><small>ESO · Bachillerato · 27 métodos, 296 ejercicios con explicación. <a href="./maer/">Explorar biblioteca MAER</a></small></div><form action="./maer/" method="get"><input name="codigo" type="search" aria-label="Código MAER de tu ejercicio" placeholder="Ej. B01P-01 o M15" autocomplete="off" required><button type="submit">Buscar código →</button></form></div></section><noscript><p style="padding:2rem;text-align:center">Este portal necesita JavaScript para mostrar las lecciones interactivas. Actívalo en tu navegador para acceder al temario.</p></noscript>
+  <main id="app" class="app-main shell" tabindex="-1" aria-live="polite"><section class="loading"><p>Cargando las lecciones de Matemáticas…</p></section></main>
+  <footer class="site-footer"><div class="shell footer-wrap"><div><strong>Academia Teseracto</strong><span>Aprender tiene sentido cuando entiendes el camino.</span></div><div><span>Primaria · ESO · Bachillerato</span><small>Portal educativo v1.2 · MAER por código · Datos guardados solo en este dispositivo</small></div><a href="https://academiateseracto.es" target="_blank" rel="noopener noreferrer">academiateseracto.es</a></div></footer>
+  <nav class="mobile-nav" aria-label="Navegación móvil"><a href="#/inicio"><span aria-hidden="true">⌂</span>Inicio</a><a href="#/catalogo"><span aria-hidden="true">▦</span>Temas</a><a href="#/maer"><span aria-hidden="true">◎</span>MAER</a><a href="#/progreso"><span aria-hidden="true">▤</span>Avance</a><a href="#/docentes"><span aria-hidden="true">▣</span>Docentes</a></nav>
+  <input id="import-file" type="file" accept="application/json,.json" hidden aria-label="Seleccionar archivo JSON de progreso">
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
