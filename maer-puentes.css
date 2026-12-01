@@ -1,0 +1,29 @@
+/* Las ayudas no sustituyen al enunciado, ni al cálculo ni a los controles existentes. */
+.bridge-card{border:1px solid #c5dcd3;border-radius:12px;background:#eff7f3;margin:10px 0;overflow:hidden}
+.bridge-card summary{cursor:pointer;padding:12px;color:#23655a;font-weight:750;line-height:1.35}
+.bridge-inner{padding:0 12px 12px}
+.bridge-inner p{margin:8px 0;line-height:1.5}
+.bridge-label{font-size:.92rem;color:#43645b;font-weight:650;margin:8px 0}
+.bridge-equation{background:white;border-left:4px solid #267361;border-radius:6px;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5;font-weight:700}
+.bridge-derivation{background:#f0f7f3;border:1px solid #d5e5dd;border-radius:10px;padding:12px;margin:12px 0}
+.bridge-derivation ol{margin:6px 0 0;padding-left:22px}
+.calculation,.flowpart span{white-space:pre-wrap;overflow-wrap:anywhere}
+.prime-board{margin:0 auto;max-width:740px;text-align:left;padding:6px}
+.ladder-wrap{max-width:100%;overflow:auto}
+.prime-table{border-collapse:separate;border-spacing:0;width:100%;text-align:center;table-layout:auto;background:#fff;border:1px solid #c4d7d0;border-radius:10px;overflow:hidden;font-variant-numeric:tabular-nums}
+.prime-table th{background:#e8f4ee;padding:9px 5px;color:#254d46;font-size:.81rem}
+.prime-table td{border-bottom:1px solid #dbe8e2;padding:10px 5px;font-weight:730}
+.prime-table td small{display:block;color:#546777;font-size:.75rem;font-weight:500;line-height:1.25}
+.prime-table .prime-column{border-left:3px solid #287b6c;background:#e1f3eb;font-weight:850}
+.prime-table .prime-current{background:#dcece7;outline:2px solid #287b6c;outline-offset:-2px}
+.prime-table .prime-previous{background:#f3f5f8}
+.prime-table .changed,.prime-operations .changed{color:#174e48;background:#d9f1e7}
+.prime-table .copied,.prime-operations .copied{color:#6b5428;background:#fff0d6}
+.prime-operations{display:grid;gap:4px;margin:10px 0}
+.prime-operations div{padding:8px;border-radius:6px;font-size:.92rem}
+.prime-progress{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:12px 0}
+.prime-chip{display:inline-flex;align-items:center;justify-content:center;min-width:32px;min-height:32px;background:#dfefe8;color:#175d53;font-weight:800;border:1px solid #9bbfb4;border-radius:8px}
+.prime-chip[hidden],.prime-table tr[hidden]{display:none!important}
+.prime-controls{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+.prime-controls button{min-height:44px;background:white;border:1px solid #aac6bb;border-radius:8px;color:#175d53;padding:8px;font-weight:650}
+@media(max-width:480px){.prime-table th,.prime-table td{padding:7px 3px;font-size:.85rem}.prime-table td small{font-size:.69rem}.prime-controls button{flex:1;font-size:.85rem}}

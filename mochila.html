@@ -39,4 +39,4 @@ $('#mobile').addEventListener('change',()=>select($('#mobile').value));
 document.addEventListener('click',ev=>{let b=ev.target.closest('button');if(!b)return;if(b.dataset.id){select(b.dataset.id);$('#main').scrollIntoView({block:'start'});return}if(b.dataset.move){step=Math.max(0,Math.min(item().steps.length,step+Number(b.dataset.move)));cell=[0,0];reveal=false;render();$('#main').scrollIntoView({block:'start'});return}if(b.hasAttribute('data-reveal')){reveal=true;render();return}if(b.dataset.row!=null){cell=[Number(b.dataset.row),Number(b.dataset.col)];$('#diagram').innerHTML=visual(item().steps[step].visual);return}});
 render();
 </script>
-</body></html>
+<p style="text-align:center;padding:12px"><a href="./MAER_23_Puentes_Sin_Saltos_Matematicas.pdf">Consulta digital ampliada: de dónde sale cada paso (PDF)</a></p></body></html>
