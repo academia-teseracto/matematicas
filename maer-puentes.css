@@ -27,3 +27,5 @@
 .prime-controls{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
 .prime-controls button{min-height:44px;background:white;border:1px solid #aac6bb;border-radius:8px;color:#175d53;padding:8px;font-weight:650}
 @media(max-width:480px){.prime-table th,.prime-table td{padding:7px 3px;font-size:.85rem}.prime-table td small{font-size:.69rem}.prime-controls button{flex:1;font-size:.85rem}}
+
+.maer-formula{background:#edf6f1;border:1px solid #b6d3c7;border-radius:14px;padding:14px 16px;margin:12px 0;color:#172044}.maer-formula .maer-rule{font-weight:700;font-size:1.04rem;line-height:1.6;overflow-wrap:anywhere;white-space:pre-line}.maer-formula p{margin:8px 0}.maer-formula .bridge-label{color:#176b61;font-size:.78rem;letter-spacing:.07em;font-weight:800}.calculation{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;font-variant-numeric:tabular-nums}.recall .calculation{font-size:.92rem}.bridge-derivation li{margin:6px 0}@media(max-width:600px){.maer-formula{padding:10px 12px}.maer-formula .maer-rule{font-size:1rem}.calculation{font-size:1rem!important}}
