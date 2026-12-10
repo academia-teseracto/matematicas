@@ -1,0 +1,8 @@
+TESERACTO · MAER V4 — LÍMITES DESDE CERO
+
+1. PARA LA CLASE: abre Web_GitHub/index.html directamente con el navegador. Es autónomo: no necesita conexión, imágenes ni JavaScript externos. El botón de inicio conduce a C03L01.
+2. PUBLICAR: el repositorio academia-teseracto/matematicas tiene actualmente la V3.1 en su raíz. Para actualizar esa misma instalación, sube exclusivamente Web_GitHub/index.html a la raíz del repositorio (sustituye el index.html actual), confirma Commit changes y recarga cuando termine GitHub Pages. No subas la carpeta PDF ni el ZIP a GitHub.
+3. Verifica: https://academia-teseracto.github.io/matematicas/#C03L03 y #C05L02. Los nuevos códigos L corresponden a las explicaciones amplias. Los códigos E, P, A y R antiguos se mantienen.
+4. PDF: usa las clases 03, 04 y 05 V4, con el relato nuevo y los ejercicios originales. Las clases 01 y 02 conservan el contenido V3; los enlaces se ajustan a la instalación actual. Las páginas originales reutilizadas conservan la numeración V3 y sus encabezados. El cuaderno de profesor incluye respuestas de las nuevas preguntas y los solucionarios previos.
+5. Alcance: la versión actual del portal ya había reemplazado su portada general. Este paquete actualiza la sección existente en la raíz y no restaura la antigua portada, ni modifica otras materias. Si posteriormente se restaura la portada, habrá que publicar la sección en analisis-paso-a-paso y ajustar los enlaces de los PDF.
+6. GitHub: no se ha publicado automáticamente; el acceso disponible es solo lectura.
