@@ -1,0 +1,7 @@
+TESERACTO · Reparación V3.1
+
+Para continuar hoy: abre el index.html de REPARACION_RAPIDA_RAIZ en local o sube únicamente ese archivo a la raíz del repositorio matematicas, reemplazando el index.html de análisis actualmente publicado. No subas la carpeta REPARACION_RAPIDA_RAIZ.
+
+Para recuperar la estructura correcta: sube la carpeta analisis-paso-a-paso completa a la raíz. Verifica que GitHub muestre analisis-paso-a-paso/index.html. Los enlaces de los PDF apuntan a esa carpeta. Después recupera la portada anterior de GitHub (commit baae1e91335b73ac840df836e406ddc7720eecd3, archivo index.html) y añade el enlace a ./analisis-paso-a-paso/. No reviertas todo el repositorio.
+
+El HTML contiene todas las imágenes y los datos. No necesita data.js ni graficos/. Los PDF no cambian.
